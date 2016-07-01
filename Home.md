@@ -1,0 +1,16 @@
+
+Welcome to the Doom High-res Texture Project homepage
+
+
+If anyone would like to contribute fixed textures or new textures, feel free check out the [README](https://github.com/KuriKai/DHTP/blob/master/README.md) and post them on the [DHTP Thread](http://dengine.net/forums/viewtopic.php?f=3&t=875#topic) or on [Github](https://github.com/KuriKai/DHTP)
+
+
+Download
+Latest version 20150723
+
+[Doomsday Engine](https://mega.co.nz/#!w452BSRa!HZ7lP29K9PuT3FWglNQn5F6XRB-21qmohkXKNWLLGK8)
+
+[Risen 3D](https://mega.co.nz/#!k1g32IhL!bLNsg96DZOmMDQlru0a4iQ-e4ZsRbgp60pPBW20IOJ4)
+
+[Zdoom](https://mega.co.nz/#!lxBxkADa!-L2w8NgvjQ8TlR8hEdalqSVP_wUy0e96QXhOSJi7n3U)
+
