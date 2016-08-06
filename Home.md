@@ -15,4 +15,4 @@ Latest version 20150723
 [Zdoom](https://mega.co.nz/#!lxBxkADa!-L2w8NgvjQ8TlR8hEdalqSVP_wUy0e96QXhOSJi7n3U)
 
 ## Installation
-
+[Installation](https://github.com/KuriKai/DHTP/wiki/Installation)
