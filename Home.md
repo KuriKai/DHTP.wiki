@@ -6,15 +6,13 @@ If anyone would like to contribute fixed textures or new textures, feel free che
 
 
 ## Download
-Latest version 20150723
+Latest version 20171001
 
-[Doomsday Engine](https://mega.co.nz/#!w452BSRa!HZ7lP29K9PuT3FWglNQn5F6XRB-21qmohkXKNWLLGK8)
+[Doomsday Engine](https://mega.nz/#!B4gDgbwa!eULPkY7vbQ3P4tI3QB1m_cJJ-KasFGGUb2k1vygA3bE)
 
-[Risen 3D](https://mega.co.nz/#!k1g32IhL!bLNsg96DZOmMDQlru0a4iQ-e4ZsRbgp60pPBW20IOJ4)
+[Risen 3D](https://mega.nz/#!MkhijS7B!VYOx5F9M1985135RD1Ti0oLOU8zb37stKj9UcpfoVZI)
 
-Latest version 20161017
-
-[Zdoom](https://mega.nz/#!VtIhAT5J!lwhcQTE73zDkVyW8nlwNm0zU4w_AWTZhPsErKfjSjoc)
+[Zdoom](https://mega.nz/#!oxoACJ5C!t2ok308dJxPBjga8IwYwM_XcQukfnj6k8rewzlDgu-s)
 
 ## Installation
 [Installation](https://github.com/KuriKai/DHTP/wiki/Installation)
