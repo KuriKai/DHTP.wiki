@@ -12,7 +12,8 @@ Latest version 20171001
 
 [Risen 3D](https://mega.nz/#!MkhijS7B!VYOx5F9M1985135RD1Ti0oLOU8zb37stKj9UcpfoVZI)
 
-[Zdoom](https://mega.nz/#!oxoACJ5C!t2ok308dJxPBjga8IwYwM_XcQukfnj6k8rewzlDgu-s)
+Latest version 20180514
+[Zdoom](https://mega.nz/#!01IESYQJ!OnJIvkQPl6YWZwJExCr3L8vTfG5VqbMP0VL5A73Y6_U)
 
 ## Installation
 [Installation](https://github.com/KuriKai/DHTP/wiki/Installation)
