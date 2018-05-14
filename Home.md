@@ -2,7 +2,7 @@
 Welcome to the Doom High-res Texture Project homepage
 
 
-If anyone would like to contribute fixed textures or new textures, feel free check out the [README](https://github.com/KuriKai/DHTP/blob/master/README.md) and post them on the [DHTP Thread](http://dengine.net/forums/viewtopic.php?f=3&t=875#topic) or on [Github](https://github.com/KuriKai/DHTP)
+If anyone would like to contribute fixed textures or new textures, feel free check out the [README](https://github.com/KuriKai/DHTP/blob/master/README.md) and post them on the [DHTP Thread](http://talk.dengine.net/discussion/875/dhtp-doom-high-resolution-texture-project/p1) or on [Github](https://github.com/KuriKai/DHTP)
 
 
 ## Download
